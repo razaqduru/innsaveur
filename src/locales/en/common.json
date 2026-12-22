@@ -1,0 +1,78 @@
+{
+  "app": {
+    "name": "Innsaveur",
+    "tagline": "Discover. Order. Enjoy."
+  },
+  "navigation": {
+    "home": "Home",
+    "explore": "Explore Hotels",
+    "orders": "My Orders",
+    "favourites": "Favourites",
+    "profile": "Profile",
+    "cart": "My Cart",
+    "login": "Login",
+    "register": "Create Account",
+    "logout": "Logout"
+  },
+  "home": {
+    "welcome": "Discover great food and hotels",
+    "subtitle": "Explore hotel menus and order your favourite meals.",
+    "popularMeals": "Popular Meals",
+    "featuredHotels": "Featured Hotels",
+    "viewAll": "View All",
+    "searchPlaceholder": "Search meals or hotels..."
+  },
+  "hotel": {
+    "menu": "Hotel Menu",
+    "viewMenu": "View Menu",
+    "delivery": "Delivery Available",
+    "tableService": "Table Service Available"
+  },
+  "meal": {
+    "addToCart": "Add to Cart",
+    "price": "Price",
+    "available": "Available",
+    "unavailable": "Currently Unavailable",
+    "ingredients": "Ingredients",
+    "description": "Description"
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty",
+    "subtotal": "Subtotal",
+    "total": "Total",
+    "checkout": "Proceed to Checkout",
+    "remove": "Remove"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "delivery": "Delivery",
+    "tableService": "Table Service",
+    "address": "Delivery Address",
+    "tableNumber": "Table Number",
+    "placeOrder": "Place Order"
+  },
+  "orders": {
+    "title": "My Orders",
+    "track": "Track Order",
+    "details": "Order Details",
+    "cancel": "Cancel Order"
+  },
+  "profile": {
+    "title": "My Profile",
+    "personalInformation": "Personal Information",
+    "edit": "Edit Profile",
+    "save": "Save Changes"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong.",
+    "retry": "Try Again",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "close": "Close",
+    "search": "Search",
+    "currency": "TZS"
+  }
+}

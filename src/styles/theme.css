@@ -1,0 +1,64 @@
+:root {
+  /* Brand colours */
+  --brand-primary: #E97824;
+  --brand-primary-hover: #D96516;
+  --brand-primary-light: #FFF0E3;
+
+  /* Backgrounds */
+  --background: #FFFCF8;
+  --surface: #FFFFFF;
+  --surface-secondary: #FFF5E9;
+
+  /* Text */
+  --foreground: #292522;
+  --muted: #78716C;
+  --muted-light: #A8A29E;
+
+  /* Borders */
+  --border: #F1E5D8;
+  --input: #E7D9CC;
+
+  /* Status colours */
+  --success: #218653;
+  --warning: #D99118;
+  --danger: #D94343;
+  --info: #3478C5;
+
+  /* Layout */
+  --header-height: 72px;
+  --sidebar-width: 260px;
+  --content-max-width: 1440px;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgb(41 37 34 / 5%);
+  --shadow-md: 0 8px 24px rgb(41 37 34 / 8%);
+  --shadow-lg: 0 16px 40px rgb(41 37 34 / 12%);
+}
+
+.dark {
+  --brand-primary: #F18A3A;
+  --brand-primary-hover: #FF9B50;
+  --brand-primary-light: #452A19;
+
+  --background: #171513;
+  --surface: #211E1B;
+  --surface-secondary: #2A241F;
+
+  --foreground: #F8F4EF;
+  --muted: #B5AAA0;
+  --muted-light: #8D837A;
+
+  --border: #3A332D;
+  --input: #494037;
+
+  --success: #4DBB83;
+  --warning: #E8AD43;
+  --danger: #F16B6B;
+  --info: #70A9E8;
+}

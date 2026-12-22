@@ -1,0 +1,78 @@
+{
+  "app": {
+    "name": "Innsaveur",
+    "tagline": "Gundua. Agiza. Furahia."
+  },
+  "navigation": {
+    "home": "Nyumbani",
+    "explore": "Gundua Hoteli",
+    "orders": "Maagizo Yangu",
+    "favourites": "Vipendwa",
+    "profile": "Wasifu",
+    "cart": "Kikapu Changu",
+    "login": "Ingia",
+    "register": "Fungua Akaunti",
+    "logout": "Toka"
+  },
+  "home": {
+    "welcome": "Gundua chakula na hoteli bora",
+    "subtitle": "Angalia menyu za hoteli na agiza chakula unachopenda.",
+    "popularMeals": "Vyakula Maarufu",
+    "featuredHotels": "Hoteli Zinazopendekezwa",
+    "viewAll": "Ona Vyote",
+    "searchPlaceholder": "Tafuta chakula au hoteli..."
+  },
+  "hotel": {
+    "menu": "Menyu ya Hoteli",
+    "viewMenu": "Ona Menyu",
+    "delivery": "Usafirishaji Unapatikana",
+    "tableService": "Huduma ya Meza Inapatikana"
+  },
+  "meal": {
+    "addToCart": "Ongeza Kikapuni",
+    "price": "Bei",
+    "available": "Kinapatikana",
+    "unavailable": "Kwa Sasa Hakipatikani",
+    "ingredients": "Viungo",
+    "description": "Maelezo"
+  },
+  "cart": {
+    "title": "Kikapu Chako",
+    "empty": "Kikapu chako hakina bidhaa",
+    "subtotal": "Jumla Ndogo",
+    "total": "Jumla",
+    "checkout": "Endelea Kulipa",
+    "remove": "Ondoa"
+  },
+  "checkout": {
+    "title": "Malipo",
+    "delivery": "Usafirishaji",
+    "tableService": "Huduma ya Meza",
+    "address": "Anwani ya Usafirishaji",
+    "tableNumber": "Namba ya Meza",
+    "placeOrder": "Weka Agizo"
+  },
+  "orders": {
+    "title": "Maagizo Yangu",
+    "track": "Fuatilia Agizo",
+    "details": "Maelezo ya Agizo",
+    "cancel": "Ghairi Agizo"
+  },
+  "profile": {
+    "title": "Wasifu Wangu",
+    "personalInformation": "Taarifa Binafsi",
+    "edit": "Hariri Wasifu",
+    "save": "Hifadhi Mabadiliko"
+  },
+  "common": {
+    "loading": "Inapakia...",
+    "error": "Hitilafu imetokea.",
+    "retry": "Jaribu Tena",
+    "cancel": "Ghairi",
+    "confirm": "Thibitisha",
+    "save": "Hifadhi",
+    "close": "Funga",
+    "search": "Tafuta",
+    "currency": "TZS"
+  }
+}
